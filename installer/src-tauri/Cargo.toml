@@ -3,7 +3,7 @@ name = "driver-updater-setup"
 version = "1.1.2"
 description = "Driver Updater unified setup wizard"
 edition = "2021"
-rust-version = "1.77"
+rust-version = "1.92"
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
@@ -14,7 +14,7 @@ serde_json = "1"
 sha2 = "0.11"
 getrandom = "0.4"
 tauri = { version = "2", features = [] }
-rfd = "0.17"
+rfd = "0.18"
 
 [target.'cfg(windows)'.dependencies]
 windows-sys = { version = "0.61", features = ["Win32_System_Threading", "Win32_Storage_FileSystem"] }
